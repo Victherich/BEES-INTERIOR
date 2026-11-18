@@ -622,7 +622,7 @@ export default function Header() {
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <img src="/logo.jpeg" alt="Bees Interior Logo" style={{ height: "50px", borderRadius:"10px" }} />    
               <Logo>
-                Bees<span>Interior</span>
+                Accessories By<span>BEES</span>
               </Logo>
             </div>
           </Link>

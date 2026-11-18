@@ -308,7 +308,7 @@ export default function HeroSection() {
 
         {/* Static Main Headline */}
         <Title>
-          BEES<HighlightSpan> INTERIOR</HighlightSpan>
+          ACCESSORIES BY<HighlightSpan> BEES</HighlightSpan>
         </Title>
 
         {/* Dynamic Animated Subtitle Description */}

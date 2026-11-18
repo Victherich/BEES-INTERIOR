@@ -609,10 +609,11 @@ useEffect(() => {
         />
         <HeroContent>
           <HeroTitle>
-            Welcome to Our Store<br/> <span>Shop Our Collections</span>
+            Accessoriesbybees store
+            {/* Welcome to Our Store<br/> <span>Shop Our Collections</span> */}
           </HeroTitle>
           <HeroSubtitle>
-            Explore premium accessories, bespoke lighting, and premium decor elements designed to transform your living spaces.
+            {/* Explore premium accessories, bespoke lighting, and premium decor elements designed to transform your living spaces. */}
           </HeroSubtitle>
           <SearchInput
             type="text"

@@ -5,6 +5,7 @@ import LandingProductsSection from '@/components/LandingProductsSection';
 import Link from 'next/link';
 import WhyChooseUsSection from '@/components/WhyChooseUsSection';
 import HeroSection2 from '@/components/Hero';
+import AboutAccessoriesByBees from '@/components/AboutAccessoriesByBeesComponent';
 
 
 // --- THEME & ANIMATIONS ---
@@ -544,7 +545,7 @@ export default function CompleteLandingPage() {
           ))}
         </StatsSection>
       </Fade>
-
+<AboutAccessoriesByBees/>
       {/* 3. SERVICES SECTION */}
       <ServicesSection>
         <SectionHeader>

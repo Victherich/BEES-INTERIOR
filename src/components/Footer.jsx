@@ -213,7 +213,7 @@ export default function Footer() {
             <Link href="/" style={{ textDecoration: 'none' }}>
               <img src="/logo.jpeg" alt="Bees Interior Logo" style={{ height: "50px", marginBottom: "10px", borderRadius: "10px" }} />  
               <Logo>
-                Bees<span>Interior</span>
+                Accessories by<span>BEES</span>
               </Logo>
             </Link>
             <FooterText>
@@ -265,7 +265,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <BottomBar>
           <Copyright>
-            &copy; {currentYear} Bees Interior. All rights reserved.
+            &copy; {currentYear} Accessories by BEES. All rights reserved.
           </Copyright>
           <LegalLinks>
             <Link href="/privacy-policy">Privacy Policy</Link>

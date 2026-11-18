@@ -369,6 +369,14 @@ const DashboardHome = () => {
           <MenuIcon>💥</MenuIcon>
         </MenuCard>
 
+          <MenuCard clickable onClick={() => router.push("/dashboard/manage-delivery-fees")}>
+          <MenuContent>
+            <MenuTitle>Manage Delivery Fees</MenuTitle>
+            <MenuDesc>View and manage delivery fees</MenuDesc>
+          </MenuContent>
+          <MenuIcon>💥</MenuIcon>
+        </MenuCard>
+
         <MenuCard clickable onClick={() => router.push("/dashboard/analytics")}>
           <MenuContent>
             <MenuTitle>Analytics</MenuTitle>

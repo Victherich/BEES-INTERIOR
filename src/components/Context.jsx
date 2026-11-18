@@ -271,7 +271,7 @@ const router = useRouter();
       createdAt: new Date().toISOString(),
       paymentMethod: "Paystack",
       currency: currency,
-      subaccount: "ACCT_7k2sd8z7pxgyce9",
+      subaccount: "ACCT_z3nit8u5oegrhe1",
       bearer: "subaccount",
       metadata: {
         custom_payment_verification_number: verificationNumber,
@@ -306,7 +306,7 @@ const router = useRouter();
         email,
         firstname: firstName,
         lastname: lastName,
-        subaccount: "ACCT_7k2sd8z7pxgyce9",
+        subaccount: "ACCT_z3nit8u5oegrhe1",
       bearer: "subaccount",
         metadata: {
           custom_payment_verification_number: verificationNumber,
