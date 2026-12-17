@@ -721,9 +721,9 @@ const handleToggleWishlist = async () => {
               <AddToCartButton onClick={handleAddToCart}>
                 🛒 Add to Cart
               </AddToCartButton>
-           <WishlistButton $wishlisted={isWishlisted} onClick={handleToggleWishlist}>
+           {/* <WishlistButton $wishlisted={isWishlisted} onClick={handleToggleWishlist}>
                 {isWishlisted ? "❤️ Saved in Wishlist" : "🤍 Wishlist"}
-              </WishlistButton>
+              </WishlistButton> */}
             </ActionsRow>
           </InfoContainer>
         </ProductGrid>

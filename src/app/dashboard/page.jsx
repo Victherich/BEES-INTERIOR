@@ -355,8 +355,8 @@ const DashboardHome = () => {
 
         <MenuCard clickable onClick={() => router.push("/dashboard/manage-users")}>
           <MenuContent>
-            <MenuTitle>Manage Users</MenuTitle>
-            <MenuDesc>View and manage customer information</MenuDesc>
+            <MenuTitle>Manage Admin Users</MenuTitle>
+            <MenuDesc>View and manage admin user information</MenuDesc>
           </MenuContent>
           <MenuIcon>🛋️</MenuIcon>
         </MenuCard>
@@ -395,42 +395,25 @@ const DashboardHome = () => {
 
       </MenuGrid>}
 
-      {/* E-Commerce Metrics / Quick Stats */}
-      {/* <SectionTitle>Store Overview</SectionTitle>
-      <StatsGrid>
-        <StatCard>
-          <StatLabel>Active Orders</StatLabel>
-          <StatValue>2</StatValue>
-        </StatCard>
-        <StatCard>
-          <StatLabel>Wishlist Items</StatLabel>
-          <StatValue>5</StatValue>
-        </StatCard>
-        <StatCard>
-          <StatLabel>My Cart Items</StatLabel>
-          <StatValue>1 Item</StatValue>
-        </StatCard>
      
-      </StatsGrid> */}
-
       {/* E-Commerce Quick Actions / Navigation */}
-      <SectionTitle>Customer Actions</SectionTitle>
-      <MenuGrid>
+      {/* <SectionTitle>Customer Actions</SectionTitle> */}
+      {/* <MenuGrid>
         <MenuCard clickable onClick={() => router.push("/dashboard/myorders")}>
           <MenuContent>
             <MenuTitle>My Orders</MenuTitle>
             <MenuDesc>Track shipping & delivery status</MenuDesc>
           </MenuContent>
           <MenuIcon>🛍️</MenuIcon>
-        </MenuCard>
+        </MenuCard> */}
 
-        <MenuCard clickable onClick={() => router.push("/dashboard/mywishlist")}>
+        {/* <MenuCard clickable onClick={() => router.push("/dashboard/mywishlist")}>
           <MenuContent>
             <MenuTitle>My Wishlist</MenuTitle>
             <MenuDesc>View saved items & special offers</MenuDesc>
           </MenuContent>
           <MenuIcon>📦</MenuIcon>
-        </MenuCard>
+        </MenuCard> */}
 
         {/* <MenuCard clickable  onClick={() => router.push("/dashboard/addressmanager")}>
           <MenuContent>
@@ -440,7 +423,7 @@ const DashboardHome = () => {
           <MenuIcon>🛋️</MenuIcon>
         </MenuCard> */}
 
-      </MenuGrid>
+      {/* </MenuGrid> */}
 
       {/* Recent Orders Section */}
       {/* <SectionHeaderRow>

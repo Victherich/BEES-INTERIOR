@@ -698,7 +698,7 @@ useEffect(() => {
                     onClick={() => router.push(`/productdetail/${product.id}`)}
                   >
                     <CardImageWrapper>
-                      <CardLoveIcon 
+                      {/* <CardLoveIcon 
                         onClick={(e) => handleToggleWishlist(e, product.id)}
                         title={isWishlisted ? "Remove from Wishlist" : "Add to Wishlist"}
                       >
@@ -707,7 +707,7 @@ useEffect(() => {
                         ) : (
                           <span style={{ color: Dark, fontSize: "14px" }}>🤍</span>
                         )}
-                      </CardLoveIcon>
+                      </CardLoveIcon> */}
                       <CardImage src={displayImg} alt={product.name} />
                     </CardImageWrapper>
 

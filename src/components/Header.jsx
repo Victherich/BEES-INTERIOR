@@ -640,21 +640,24 @@ export default function Header() {
 
               <NavActions>
                 {!userData && (
-                  <AuthButton 
+                  <>
+                  {/* <AuthButton 
                     href="/signup" 
                     $isPrimary={false}
                     onClick={() => setOpen(false)}
                   >
                     Sign Up
-                  </AuthButton>
-                )}
+                  </AuthButton> */}
+                </>
+                )
+                }
 
                 <AuthButton 
                   href={userData ? "/dashboard" : "/login"} 
                   $isPrimary={true}
                   onClick={() => setOpen(false)}
                 >
-                  {userData ? "My Dashboard" : "Login"}
+                  {userData ? "Dashboard" : "Admin Login"}
                 </AuthButton>
               </NavActions>
             </Nav>

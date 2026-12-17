@@ -319,9 +319,9 @@ export default function UserLogin() {
 
               <Button type="submit">Login</Button>
 
-              <LinkText onClick={() => router.push("/signup")}>
+              {/* <LinkText onClick={() => router.push("/signup")}>
                 Don't have an account? <span>Sign Up</span>
-              </LinkText>
+              </LinkText> */}
 
                <LinkText onClick={() => router.push("/forgot-password")}>
                 <span>Forgot Password</span>
